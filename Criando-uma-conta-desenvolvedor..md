@@ -1,2 +1,2 @@
 
-[![Everything Is AWESOME](https://youtu.be/p7VDKcR4bpM/0.jpg)](https://youtu.be/p7VDKcR4bpM?t=174 "Everything Is AWESOME")
+[![Everything Is AWESOME](//youtu.be/p7VDKcR4bpM/3.jpg)](//youtu.be/p7VDKcR4bpM "Everything Is AWESOME")
