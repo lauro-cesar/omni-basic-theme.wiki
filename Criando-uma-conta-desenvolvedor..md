@@ -1,1 +1,2 @@
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/p7VDKcR4bpM" frameborder="0" allowfullscreen></iframe>
+
+[![Everything Is AWESOME](https://youtu.be/p7VDKcR4bpM/0.jpg)](https://youtu.be/p7VDKcR4bpM?t=174 "Everything Is AWESOME")
